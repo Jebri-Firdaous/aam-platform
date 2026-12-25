@@ -7,12 +7,6 @@ Exploitée par Abdelmalek Acumen Management SARL.
 > [!IMPORTANT]
 > **État du projet :** démarrage. Ce README décrit l’architecture cible ; le code reste à initialiser.
 
-```mermaid
-%%{init: {'theme':'base','themeVariables':{'primaryColor':'#7c3aed','primaryTextColor':'#ffffff','primaryBorderColor':'#a78bfa','lineColor':'#a78bfa'}}}%%
-flowchart LR
-  P[Site public] --> C[Espace client] --> A[Back-office]
-```
-
 ## 🟪 Périmètre
 
 | Espace | Contenu |
@@ -60,15 +54,6 @@ aam-platform/
 ```
 
 ## 🟪 Charte graphique
-
-```mermaid
-flowchart LR
-  V["Violet<br/>#7c3aed"]:::v ~~~ L["Lavande<br/>#a78bfa"]:::l ~~~ N["Navy<br/>#0b1240"]:::n ~~~ P["Violet profond<br/>#4c1d95"]:::p
-  classDef v fill:#7c3aed,stroke:#7c3aed,color:#ffffff
-  classDef l fill:#a78bfa,stroke:#a78bfa,color:#0b1240
-  classDef n fill:#0b1240,stroke:#a78bfa,color:#ffffff
-  classDef p fill:#4c1d95,stroke:#4c1d95,color:#ffffff
-```
 
 | Élément | Règle |
 |---|---|
